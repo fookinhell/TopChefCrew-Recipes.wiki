@@ -1,5 +1,3 @@
-# Comment ajouter une recette ?
-
 * [Télécharger ce fichier](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md) (clic droit/appui long sur le lien, enregister sous ou changer le nom pour `"nom-recette.md"`)
 * modifier le fichier en suivant les _guidelines_ tirées de [ce site](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet), à retrouver plus bas
 * m'envoyer le fichier avec une photo (si possible) pour que je l'upload 😄 
