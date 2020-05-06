@@ -2,7 +2,7 @@
 
 ## Recettes
 
-+ [Entrées](./entrees)
++ [Entrées](./entrées)
 + [Plats](./plats)
 + [Desserts](./desserts)
 + [Autres](./autres)
