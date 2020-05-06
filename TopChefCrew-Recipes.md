@@ -1,6 +1,6 @@
 + [Comment ajouter une recette ?](https://github.com/fookinhell/TopChefCrew-Recipes/wiki/Comment-ajouter-une-recette-%3F)
 
-## Recette
+## Recettes
 
 + [Entrées](./entrees)
 + [Plats](./plats)
