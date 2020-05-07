@@ -94,7 +94,7 @@ git push
 
 ## Envoyez vos modifications au dépôt d'origine ("pull request")
 
-Sur la page Github de votre fork, vous devez voir un bouton "Pull request". Ecrivez un commentaire si besoin, puis valider la demande. Je dois ensuite la vérifier, vous suggérer des modifs, avant de la "merge" au dépôt d'origine 😄 
+Sur la page Github de votre fork, vous devez voir un bouton "Pull request". Ecrivez un commentaire si besoin, puis valider la demande. Je dois ensuite la vérifier, peut-être vous suggérer des modifs, avant de pouvoir la "merge" au dépôt d'origine 😄 
 
 ___
 
