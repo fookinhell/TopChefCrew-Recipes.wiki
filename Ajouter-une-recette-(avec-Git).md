@@ -4,7 +4,9 @@ instructions tirées de [ce site](https://docs.gitlab.com/ee/gitlab-basics/start
 
 Open a command shell and run the following command to check if Git is already installed in your computer:
 
+```
 git --version
+```
 
 If you have Git installed, the output will be:
 
