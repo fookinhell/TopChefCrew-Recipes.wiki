@@ -1,6 +1,6 @@
 # Instructions pour contribuer
 
-** Lisez bien tout le document, sauf la partie "Contribuer avec Git en ligne de commandes" si vous passez par le site Github, ou inversement **
+**Lisez bien tout le document, sauf la partie "Contribuer avec Git en ligne de commandes" si vous passez par le site Github, ou inversement**
 
 Inscrivez-vous sur Github, puis "Forkez" le projet, en cliquant sur le bouton "Fork" (qui se situe vers haut, à droite).
 Vous avez maintenant votre version du projet ! Vous avez le choix de faire vos contributions directement dans Github, ou via un invite de commandes.
