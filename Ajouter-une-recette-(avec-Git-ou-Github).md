@@ -5,6 +5,8 @@
 Inscrivez-vous sur Github, puis "Forkez" le projet, en cliquant sur le bouton "Fork" (qui se situe vers haut, à droite).
 Vous avez maintenant votre version du projet ! Vous avez le choix de faire vos contributions directement dans Github, ou via un invite de commandes.
 
+Les fichiers doivent suivre les règles du format Markdown, à retrouver sur [ce lien](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). Les fichiers Markdown (.md) peuvent être modifiés avec votre bloc-notes favori.
+
 ## Contribuer avec Github
 
 Vous pouvez utiliser les boutons "Create new file", "Upload files" pour ajouter vos fichiers, et en cliquant sur un fichier, vous avez une icone avec un crayon pour pouvoir l'éditer directement depuis le site.
