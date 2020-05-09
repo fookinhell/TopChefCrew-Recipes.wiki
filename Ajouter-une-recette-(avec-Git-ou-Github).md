@@ -17,7 +17,7 @@ En cliquant sur un fichier, vous avez une icone avec un crayon pour pouvoir l'é
 On vous forcera systématiquement à commit la modification en mettant un commentaire.
 
 Vous pouvez donc, au choix : 
-* aller dans le sous-dossier de votre choix, puis cliquer sur "Create new file", [ouvrir ce lien dans un nouvel onglet](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md), copiez le contenu, et collez-le dans votre nouveau fichier
+* aller dans le sous-dossier de votre choix, puis cliquer sur "Create new file". Renommer le fichier "nom-de-la-recette.md". [Ouvrir ce lien dans un nouvel onglet](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md), copiez le contenu, et collez-le dans votre nouveau fichier.
 * [Télécharger ce fichier](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md) (clic droit/appui long sur le lien, enregister sous ou changer le nom pour `"nom-recette.md"`), le modifier selon les règles proposées plus haut, puis aller dans le bon sous-dossier, et uploader le fichier avec le bouton "Upload files".
 
 *Instructions pour les photos en bas de document !*
@@ -106,9 +106,9 @@ git push
 
 ## Pour les photos
 
-Ajouter la photo dans /dossier-catégorie/photos, puis modifier le .md de la recette, et remplacer le nom du fichier dans la ligne suivante : 
+Ajouter la photo dans /dossier-catégorie/photos (le nom du fichier doit être "nom_de_la_recette.png" ou "nom_de_la_recette.jpg"), puis modifier le .md de la recette, et remplacer le nom du fichier dans la ligne suivante : 
 ```
-![photo](photos/<nom.jpg ou nom.png>)
+![photo](photos/<nom_de_la_recette.jpg ou nom_de_la_recette.png>)
 ```
 
 ## Envoyez vos modifications au dépôt d'origine ("pull request")
