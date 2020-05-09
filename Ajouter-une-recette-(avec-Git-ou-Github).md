@@ -1,16 +1,24 @@
-
-
 # Instructions pour contribuer
 
 Inscrivez-vous sur Github, puis "Forkez" le projet, en cliquant sur le bouton "Fork" (qui se situe vers haut, à droite).
 Vous avez maintenant votre version du projet ! Vous avez le choix de faire vos contributions directement dans Github, ou via un invite de commandes.
 
-Les fichiers doivent suivre les règles du format Markdown, à retrouver sur [ce lien (règles + exemples)](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). Les fichiers Markdown (.md) peuvent être modifiés avec votre bloc-notes favori.
+## Règles d'écriture
+
+Les fichiers doivent suivre les règles du format Markdown, à retrouver sur [ce lien (règles + exemples)](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). 
+Les fichiers Markdown (.md) peuvent être modifiés avec votre bloc-notes favori ;)
+
+_NB : un bon alignement dans les tableaux n'est pas obligatoire, tant que les lignes et les nouvelles casent commencent par un caractère " | "
 
 ## Contribuer avec Github
 
-Vous pouvez utiliser les boutons "Create new file", "Upload files" pour ajouter vos fichiers, et en cliquant sur un fichier, vous avez une icone avec un crayon pour pouvoir l'éditer directement depuis le site.
+Vous pouvez utiliser les boutons "Create new file" pour créer directement un fichier, "Upload files" pour ajouter vos fichiers.
+En cliquant sur un fichier, vous avez une icone avec un crayon pour pouvoir l'éditer directement depuis le site.
 On vous forcera systématiquement à commit la modification en mettant un commentaire.
+
+Vous pouvez donc, au choix : 
+* cliquer sur "Create new file", [ouvrir ce lien dans un nouvel onglet](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md), copiez le contenu, et collez-le dans votre nouveau fichier
+* [Télécharger ce fichier](https://github.com/fookinhell/TopChefCrew-Recipes/raw/master/template.md) (clic droit/appui long sur le lien, enregister sous ou changer le nom pour `"nom-recette.md"`), le modifier selon les règles proposées plus haut, puis l'uploader avec le bouton "Upload files".
 
 ## Contribuer avec Git en ligne de commandes
 
@@ -85,7 +93,7 @@ git merge upstream/master
 Une fois vos modifications faites, vous devez les commit : 
 
 ```
-git commit -m "<décrire votre modif ici>"
+git commit -m "décrire votre modif ici"
 ```
 
 Puis, les "push" sur votre fork : 
@@ -93,6 +101,7 @@ Puis, les "push" sur votre fork :
 ```
 git push
 ```
+
 
 ## Envoyez vos modifications au dépôt d'origine ("pull request")
 
