@@ -116,6 +116,11 @@ Le nom du fichier doit être "nom_de_la_recette.png" ou "nom_de_la_recette.jpg".
 ![photo](photos/<nom_de_la_recette.jpg ou nom_de_la_recette.png>)
 ```
 
+Dans notre exemple, on changerait la ligne du fichier /plats/pates-carbo.md par
+```
+![photo](photos/pates_carbo.png)
+```
+
 ## Envoyez vos modifications au dépôt d'origine ("pull request")
 
 Sur la page Github de votre fork, vous devez voir un bouton "Pull request". Ecrivez un commentaire si besoin, puis valider la demande. Je dois ensuite la vérifier, peut-être vous suggérer des modifs, avant de pouvoir la "merge" au dépôt d'origine 😄 
