@@ -8,9 +8,10 @@ Vous avez maintenant votre version du projet ! Vous avez le choix de faire vos c
 ## Règles d'écriture
 
 Les fichiers doivent suivre les règles du format Markdown, à retrouver sur [ce lien (règles + exemples)](https://github.com/adam-p/markdown-here/wiki/Markdown-Here-Cheatsheet). 
+Nommez vos fichiers de recettes en minuscule, chaque mot espacé par un tiret (ex : pates-carbo.md).
 Les fichiers Markdown (.md) peuvent être modifiés avec votre bloc-notes favori ;)
 
-_NB : un bon alignement dans les tableaux n'est pas obligatoire, tant que les lignes et les nouvelles casent commencent par un caractère " | "
+_NB : un bon alignement dans les tableaux n'est pas obligatoire, tant que les lignes et les nouvelles casent commencent par un caractère " | "_
 
 ## Contribuer avec Github
 
