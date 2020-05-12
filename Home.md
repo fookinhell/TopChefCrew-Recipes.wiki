@@ -6,8 +6,10 @@
 
 # Recettes
 
-+ [Entrées](./entrées)
-+ [Plats](./plats)
-+ [Desserts](./desserts)
++ [Accompagnements](./accompagnements)
 + [Autres](./autres)
 + [Cocktails](./cocktails)
++ [Desserts](./desserts)
++ [Entrées](./entrées)
++ [Plats](./plats)
++ [Sauces](./sauces)
