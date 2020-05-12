@@ -109,7 +109,8 @@ git push
 
 ## Pour les photos
 
-Ajouter la photo dans /dossier-catégorie/photos (le nom du fichier doit être "nom_de_la_recette.png" ou "nom_de_la_recette.jpg"), puis modifier le .md de la recette, et remplacer le nom du fichier dans la ligne suivante : 
+Ajouter la photo dans /dossier-catégorie/photos (ex : pour des pates carbo, on serait dans /plats/photos)
+Le nom du fichier doit être "nom_de_la_recette.png" ou "nom_de_la_recette.jpg". Modifier ensuite le .md de la recette, et remplacer le nom du fichier dans la ligne suivante : 
 ```
 ![photo](photos/<nom_de_la_recette.jpg ou nom_de_la_recette.png>)
 ```
