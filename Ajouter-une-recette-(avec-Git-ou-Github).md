@@ -116,7 +116,7 @@ Le nom du fichier doit être "nom_de_la_recette.png" ou "nom_de_la_recette.jpg".
 ![photo](photos/<nom_de_la_recette.jpg ou nom_de_la_recette.png>)
 ```
 
-Dans notre exemple, on changerait la ligne du fichier /plats/pates-carbo.md par
+Dans notre exemple, on changerait cette ligne dans le fichier /plats/pates-carbo.md par
 ```
 ![photo](photos/pates_carbo.png)
 ```
